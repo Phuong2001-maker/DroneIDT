@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dự án tiêu biểu - TNFlying</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: { DEFAULT: '#2773ad', dark: '#1e5f8f', light: '#e0f2fe' },
+            },
+            fontFamily: { sans: ['Inter', 'sans-serif'] }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+      .dropdown:hover .dropdown-menu { display: block; animation: fadeIn 0.2s ease-in-out; }
+      @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+  </head>
+  <body class="bg-slate-50 font-sans">
+    
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-brand shadow-lg border-b border-blue-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          
+          <!-- Logo -->
+          <a href="index.html" class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center shadow-md">
+              <i data-lucide="plane" class="text-brand w-6 h-6 transform -rotate-45"></i>
+            </div>
+            <div class="flex flex-col">
+              <span class="text-xl font-bold text-white leading-none">TNFlying</span>
+              <span class="text-xs text-blue-100 font-medium tracking-wider mt-0.5">VIETNAM DRONE HUB</span>
+            </div>
+          </a>
+
+          <!-- Desktop Menu -->
+          <div class="hidden lg:flex items-center space-x-1">
+            <a href="GioiThieu.html" class="px-3 py-2 text-sm font-medium text-white hover:bg-white/10 rounded-md transition-colors">Giới thiệu</a>
+
+            <!-- Sản phẩm Dropdown -->
+            <div class="relative dropdown group">
+              <a href="ProductList.html" class="flex items-center gap-1 px-3 py-2 text-sm font-medium text-white hover:bg-white/10 rounded-md transition-colors">
+                Sản phẩm <i data-lucide="chevron-down" class="w-4 h-4 text-blue-200"></i>
+              </a>
+              <div class="dropdown-menu absolute left-0 mt-0 w-72 bg-white rounded-lg shadow-xl hidden pt-2 z-50 border border-gray-100">
+                <div class="py-2">
+                    <a href="ProductList.html" class="flex items-start gap-3 px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 group/item border-b border-gray-50">
+                        <div class="bg-blue-100 p-2 rounded-md group-hover/item:bg-brand group-hover/item:text-white transition-colors">
+                            <i data-lucide="camera" class="w-5 h-5 text-brand group-hover/item:text-white"></i>
+                        </div>
+                        <div>
+                            <span class="font-semibold block text-slate-800 group-hover/item:text-brand">Drone (Flycam)</span>
+                        </div>
+                    </a>
+                    <a href="ProductList.html" class="flex items-start gap-3 px-4 py-3 text-sm text-gray-700 hover:bg-blue-50 group/item">
+                        <div class="bg-blue-100 p-2 rounded-md group-hover/item:bg-brand group-hover/item:text-white transition-colors">
+                            <i data-lucide="box" class="w-5 h-5 text-brand group-hover/item:text-white"></i>
+                        </div>
+                        <div>
+                             <span class="font-semibold block text-slate-800 group-hover/item:text-brand">Linh kiện & Phụ kiện</span>
+                        </div>
+                    </a>
+                </div>
+              </div>
+            </div>
+
+            <a href="ProjectList.html" class="px-3 py-2 text-sm font-medium text-white bg-white/20 rounded-md transition-colors">Dự án</a>
+            <a href="Map.html" class="px-3 py-2 text-sm font-medium text-white hover:bg-white/10 rounded-md transition-colors flex items-center gap-1"><i data-lucide="map" class="w-4 h-4 text-blue-200"></i> Bản đồ bay</a>
+            
+            <!-- Kiến thức Dropdown -->
+            <div class="relative dropdown group">
+              <a href="list.html" class="flex items-center gap-1 px-3 py-2 text-sm font-medium text-white hover:bg-white/10 rounded-md transition-colors">
+                Kiến thức <i data-lucide="chevron-down" class="w-4 h-4 text-blue-200"></i>
+              </a>
+              <div class="dropdown-menu absolute left-0 mt-0 w-64 bg-white rounded-lg shadow-xl hidden pt-2 z-50 border border-gray-100">
+                <div class="py-2">
+                    <a href="Document.html" class="flex items-center gap-3 px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-brand group/item">
+                        <i data-lucide="book-open" class="w-4 h-4 text-gray-400 group-hover/item:text-brand"></i> Hướng dẫn sử dụng
+                    </a>
+                    <a href="FAQ.html" class="flex items-center gap-3 px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-brand group/item">
+                        <i data-lucide="shield-alert" class="w-4 h-4 text-gray-400 group-hover/item:text-brand"></i> An toàn bay
+                    </a>
+                    <a href="list.html" class="flex items-center gap-3 px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-brand group/item">
+                        <i data-lucide="newspaper" class="w-4 h-4 text-gray-400 group-hover/item:text-brand"></i> Tin tức
+                    </a>
+                </div>
+              </div>
+            </div>
+
+            <a href="TrainingList.html" class="px-3 py-2 text-sm font-medium text-white hover:bg-white/10 rounded-md transition-colors">Đào tạo</a>
+            <a href="index.html#contact-section" class="px-3 py-2 text-sm font-medium text-white hover:bg-white/10 rounded-md transition-colors">Liên hệ</a>
+            
+            <!-- Search -->
+            <button class="ml-2 p-2 rounded-full text-white hover:bg-white/20 transition-colors" title="Tìm kiếm">
+               <i data-lucide="search" class="w-5 h-5"></i>
+            </button>
+
+            <!-- Language Selector -->
+            <div class="relative dropdown group ml-2">
+                <button class="flex items-center gap-1 px-3 py-1.5 text-sm font-bold text-white bg-white/10 hover:bg-white/20 rounded-full transition-colors border border-white/20">
+                    <i data-lucide="globe" class="w-4 h-4"></i>
+                    <span>VI</span>
+                    <i data-lucide="chevron-down" class="w-3 h-3 text-blue-200"></i>
+                </button>
+                <div class="dropdown-menu absolute right-0 mt-0 w-32 bg-white rounded-lg shadow-xl hidden pt-2 z-50 border border-gray-100">
+                    <div class="py-1">
+                        <a href="#" class="flex items-center justify-between px-4 py-2 text-sm text-brand font-bold bg-blue-50">
+                            <span>Tiếng Việt</span> <i data-lucide="check" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#" class="flex items-center justify-between px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-brand">
+                            <span>English</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+          </div>
+
+          <!-- Mobile menu button -->
+          <div class="-mr-2 flex lg:hidden items-center gap-2">
+            <button class="inline-flex items-center justify-center p-2 rounded-md text-white hover:bg-white/10 focus:outline-none">
+              <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header class="bg-slate-900 py-16 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&q=80&w=1920')"></div>
+        <div class="max-w-7xl mx-auto px-4 relative z-10 text-center">
+            <h1 class="text-4xl font-bold text-white mb-4">Dự án tiêu biểu</h1>
+            <p class="text-blue-100 max-w-2xl mx-auto">Khám phá các giải pháp Drone mà chúng tôi đã triển khai thành công trên khắp Việt Nam.</p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-12">
+        <!-- Filter -->
+        <div class="flex flex-wrap justify-center gap-4 mb-12">
+            <button class="px-4 py-2 bg-brand text-white rounded-full font-medium shadow-md">Tất cả</button>
+            <button class="px-4 py-2 bg-white text-slate-600 hover:bg-slate-100 rounded-full font-medium border border-slate-200 transition-colors">Nông nghiệp</button>
+            <button class="px-4 py-2 bg-white text-slate-600 hover:bg-slate-100 rounded-full font-medium border border-slate-200 transition-colors">Sự kiện</button>
+            <button class="px-4 py-2 bg-white text-slate-600 hover:bg-slate-100 rounded-full font-medium border border-slate-200 transition-colors">Khảo sát & Bản đồ</button>
+        </div>
+
+        <!-- Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Project 1 -->
+            <a href="ProjectDetail.html" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-200">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1625246333195-09d9b63bd48a?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute top-4 left-4 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full">Nông nghiệp</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-slate-800 mb-2 group-hover:text-brand">Phun thuốc tự động Đồng Tháp</h3>
+                    <p class="text-slate-500 text-sm line-clamp-3 mb-4">Triển khai đội bay DJI Agras T40 cho 500ha lúa, giúp tăng năng suất 200% và bảo vệ sức khỏe người nông dân.</p>
+                    <span class="text-brand font-medium text-sm flex items-center">Xem chi tiết <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i></span>
+                </div>
+            </a>
+            <!-- Project 2 -->
+            <a href="ProjectDetail.html" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-200">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1527011046414-4781f1f94f8c?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute top-4 left-4 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full">Sự kiện</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-slate-800 mb-2 group-hover:text-brand">Drone Light Show Hạ Long</h3>
+                    <p class="text-slate-500 text-sm line-clamp-3 mb-4">Màn trình diễn ánh sáng nghệ thuật với 200 drone tạo hình rồng bay trên vịnh Hạ Long, thu hút hàng ngàn du khách.</p>
+                    <span class="text-brand font-medium text-sm flex items-center">Xem chi tiết <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i></span>
+                </div>
+            </a>
+            <!-- Project 3 -->
+            <a href="ProjectDetail.html" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-200">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute top-4 left-4 bg-orange-600 text-white text-xs font-bold px-3 py-1 rounded-full">Khảo sát</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-slate-800 mb-2 group-hover:text-brand">Bản đồ số 3D KCN Bắc Ninh</h3>
+                    <p class="text-slate-500 text-sm line-clamp-3 mb-4">Sử dụng DJI Matrice 300 RTK để dựng mô hình 3D chính xác 99% phục vụ công tác quy hoạch và xây dựng khu công nghiệp.</p>
+                    <span class="text-brand font-medium text-sm flex items-center">Xem chi tiết <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i></span>
+                </div>
+            </a>
+             <!-- Project 4 -->
+            <a href="ProjectDetail.html" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-200">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1508614589041-895b8c9d7418?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute top-4 left-4 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">Media</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-slate-800 mb-2 group-hover:text-brand">Quay phim giải đua F1 Vietnam</h3>
+                    <p class="text-slate-500 text-sm line-clamp-3 mb-4">Sử dụng FPV Drone tốc độ cao để ghi lại những thước phim hành động nghẹt thở trên đường đua.</p>
+                    <span class="text-brand font-medium text-sm flex items-center">Xem chi tiết <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i></span>
+                </div>
+            </a>
+        </div>
+    </main>
+    <script>lucide.createIcons();</script>
+  </body>
+</html>
+    
